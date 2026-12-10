@@ -5,7 +5,7 @@ Situs ini sudah dilengkapi: judul dan deskripsi untuk hasil pencarian, data ters
 (og-image.png), favicon, sitemap.xml, robots.txt, dan halaman kebijakan privasi.
 
 ## 1. Alamat situs
-Situs online di `https://riko0552-creator.github.io/SahPlan/` (GitHub Pages).
+Situs online di `https://sahplan.github.io/` (GitHub Pages).
 Jika nanti membeli domain sendiri, cari-ganti alamat itu di:
 index.html, kebijakan-privasi.html, sitemap.xml, robots.txt.
 
@@ -19,10 +19,10 @@ Di bagian bawah index.html ada `const CONFIG = {...}`:
 
 ## 4. Daftarkan ke Google Search Console
 1. Buka https://search.google.com/search-console, pilih "URL prefix",
-   masukkan https://riko0552-creator.github.io/SahPlan/
+   masukkan https://sahplan.github.io/
 2. Pilih verifikasi "HTML tag", salin tag meta dari Google, lalu tempel di <head> index.html.
-3. Menu Sitemaps: kirim https://riko0552-creator.github.io/SahPlan/sitemap.xml
-4. Menu URL Inspection: masukkan https://riko0552-creator.github.io/SahPlan/ lalu klik "Request indexing".
+3. Menu Sitemaps: kirim https://sahplan.github.io/sitemap.xml
+4. Menu URL Inspection: masukkan https://sahplan.github.io/ lalu klik "Request indexing".
 Biasanya situs mulai muncul dalam beberapa hari sampai beberapa minggu.
 
 ## 5. Google Business Profile (opsional)

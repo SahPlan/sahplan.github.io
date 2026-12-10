@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://riko0552-creator.github.io/SahPlan/sitemap.xml
+Sitemap: https://sahplan.github.io/sitemap.xml
