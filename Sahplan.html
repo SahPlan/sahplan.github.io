@@ -1,0 +1,635 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SahPlan</title>
+<meta name="claude:search" content="Situs SahPlan, aplikasi perencanaan pernikahan berbasis anggaran untuk seluruh Indonesia. Pengunjung mengisi dana, jumlah tamu, kota dan tanggal acara, lalu melihat alokasi per pos, simulasi tabungan, serta perkiraan gedung dan dekor yang masuk budget. Berisi fitur, paket harga, pendaftaran vendor, profil pendiri, FAQ dan formulir pendaftaran, bernuansa undangan pernikahan merah marun dan emas.">
+<meta name="description" content="SahPlan adalah aplikasi perencana budget pernikahan untuk seluruh Indonesia. Hitung dana nikah, temukan gedung dan dekor sesuai anggaran, catat DP dan cicilan vendor, dan rekap amplop digital. Vendor bisa mendaftar gratis.">
+<meta name="keywords" content="aplikasi budget pernikahan, kalkulator biaya nikah, rencana anggaran pernikahan, biaya nikah, vendor pernikahan, gedung pernikahan murah, dekorasi pernikahan, amplop digital, buku tamu digital, wedding planner Indonesia">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="SahPlan">
+<meta name="theme-color" content="#7a1f45">
+<link rel="canonical" href="https://sahplan.id/">
+<link rel="alternate icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-48.png" sizes="48x48" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%237a1f45'/%3E%3Ccircle cx='25' cy='36' r='14' fill='none' stroke='%23e0b75a' stroke-width='4'/%3E%3Ccircle cx='39' cy='36' r='14' fill='none' stroke='%23fff' stroke-width='4'/%3E%3Cpath d='M39 14l4 6h-8z' fill='%23e0b75a'/%3E%3C/svg%3E">
+<link rel="manifest" href="site.webmanifest">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="id_ID">
+<meta property="og:site_name" content="SahPlan">
+<meta property="og:title" content="SahPlan | Nikah sesuai budget, tercatat sampai rupiah terakhir">
+<meta property="og:description" content="Hitung dana nikah, temukan gedung dan dekor sesuai anggaran, catat cicilan vendor, dan rekap amplop digital. Untuk pasangan dan vendor di seluruh Indonesia.">
+<meta property="og:url" content="https://sahplan.id/">
+<meta property="og:image" content="https://sahplan.id/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="SahPlan | Aplikasi Perencana Budget Pernikahan">
+<meta name="twitter:description" content="Nikah sesuai budget, tercatat sampai rupiah terakhir.">
+<meta name="twitter:image" content="https://sahplan.id/og-image.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"Organization","@id":"https://sahplan.id/#org","name":"SahPlan","url":"https://sahplan.id/","logo":"https://sahplan.id/apple-touch-icon.png","slogan":"Nikah sesuai budget, tercatat sampai rupiah terakhir.","areaServed":{"@type":"Country","name":"Indonesia"},"contactPoint":[{"@type":"ContactPoint","telephone":"+62-856-9184-8695","contactType":"customer service","areaServed":"ID","availableLanguage":"Indonesian"},{"@type":"ContactPoint","telephone":"+62-822-6077-1498","contactType":"customer service","areaServed":"ID","availableLanguage":"Indonesian"}],"founder":[{"@type":"Person","name":"Riko","jobTitle":"Founder","image":"https://sahplan.id/images/riko.jpg"},{"@type":"Person","name":"Eriska Hadijah Hutagalung","jobTitle":"Founder","image":"https://sahplan.id/images/eriska.jpg"}]},
+{"@type":"WebSite","@id":"https://sahplan.id/#web","url":"https://sahplan.id/","name":"SahPlan","inLanguage":"id-ID","publisher":{"@id":"https://sahplan.id/#org"}},
+{"@type":"SoftwareApplication","name":"SahPlan","applicationCategory":"FinanceApplication","operatingSystem":"Android, iOS, Web","inLanguage":"id-ID","description":"Aplikasi perencana dan pencatat keuangan pernikahan dengan rekomendasi gedung dan dekor sesuai anggaran, pengingat cicilan vendor, serta buku tamu dan amplop digital.","publisher":{"@id":"https://sahplan.id/#org"},"offers":[{"@type":"Offer","name":"Gratis","price":"0","priceCurrency":"IDR"},{"@type":"Offer","name":"Premium","price":"149000","priceCurrency":"IDR"},{"@type":"Offer","name":"Premium+","price":"399000","priceCurrency":"IDR"}]},
+{"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Apakah SahPlan menjual paket pernikahan?","acceptedAnswer":{"@type":"Answer","text":"Tidak. SahPlan hanya menyediakan aplikasi. Paket gedung, dekor, dan layanan lain dijual langsung oleh vendor yang terdaftar, dan kontraknya dibuat antara pasangan dan vendor."}},
+{"@type":"Question","name":"Apakah SahPlan memegang uang amplop saya?","acceptedAnswer":{"@type":"Answer","text":"Tidak. Pembayaran amplop digital diproses oleh payment gateway berizin dan langsung masuk ke rekening pengantin. SahPlan hanya mencatat nama tamu dan nominalnya."}},
+{"@type":"Question","name":"Di kota mana SahPlan bisa dipakai?","acceptedAnswer":{"@type":"Answer","text":"Di seluruh Indonesia, lewat Android, iOS, dan web. Pilihan vendor mengikuti vendor yang sudah terdaftar di kotamu."}},
+{"@type":"Question","name":"Bagaimana vendor mendaftar di SahPlan?","acceptedAnswer":{"@type":"Answer","text":"Isi formulir pendaftaran vendor. Tim kurasi mengecek lokasi, portofolio, dan harga paket, lalu usaha Anda tampil sebagai pilihan bagi pasangan yang budgetnya cocok. Listing gratis, dengan komisi 5% per booking."}}
+]}
+]}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion meets money tool: tender, calm, exact
+   IDEA an undangan pernikahan that doubles as a buku kas: marun card, gold rules, ledger rows
+   PICTURE the live budget calculator: big per-guest figure, allocation ledger, savings fill
+   COLOUR white ground, marun #7a1f45 field, blush support, gold accent for what matters
+   TYPE DM Serif Display titles + Plus Jakarta Sans text
+   LAYOUT marun band with nav and title, calculator card across full width beneath; phone stacks title, result, inputs */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#170c12);--ink:light-dark(#2a1320,#f6e9ef);--rose:light-dark(#7a1f45,#e58fb0);--field:light-dark(#7a1f45,#3a1226);--blush:light-dark(#fbeef2,#24131c);--gold:light-dark(#a87a1f,#e0b75a);--line:light-dark(#ecd3dc,#3d2531);--muted:light-dark(#6e5562,#c3a9b6);--ok:light-dark(#2f6b4a,#86d4a8);--warn:light-dark(#b3261e,#ff8a80);--card:light-dark(#ffffff,#1f1119)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.08;letter-spacing:-.01em;text-wrap:balance;margin:0}
+h2{font-size:clamp(30px,4vw,44px)}h3{font-size:22px}
+a{color:var(--rose)}
+.band{padding-block:clamp(36px,5vw,72px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.lead{font-size:17px;color:var(--muted);max-width:62ch}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 22px;border-radius:999px;border:1.5px solid var(--rose);background:var(--rose);color:var(--bg);font:600 16px/1 inherit;font-family:inherit;text-decoration:none;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--rose)}
+.btn:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.nw{white-space:nowrap}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.top{background:var(--field);color:#fff;padding-bottom:150px}
+.navwrap{position:sticky;top:0;z-index:30;background:var(--field);border-bottom:1px solid rgba(224,183,90,.25)}
+.menu{display:none;min-height:40px;padding:0 16px;border-radius:999px;border:1.5px solid #f3c9d8;background:transparent;color:#fff;font:600 15px inherit;font-family:inherit;cursor:pointer}
+.nav{display:flex;flex-wrap:wrap;align-items:center;gap:8px 26px;padding:12px max(5vw,16px);max-width:1340px;margin:0 auto}
+.logo{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font:24px "DM Serif Display",serif}
+.nav nav{display:flex;flex-wrap:wrap;gap:4px 20px;margin-left:auto}
+.nav nav a{color:#fbe3ec;text-decoration:none;font-weight:500;padding:8px 0}
+.nav nav a:hover{color:#fff;text-decoration:underline;text-underline-offset:4px}
+.nav .btn{background:#fff;color:#7a1f45;border-color:#fff;min-height:40px}
+.hero{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px 48px;align-items:end;padding-top:28px}
+.hero h1{font-size:clamp(36px,5.2vw,60px);color:#fff}
+.hero p{color:#f7d9e4;font-size:17px;margin:0;max-width:52ch}
+.hero .cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.hero .cta .btn{background:#fff;color:#7a1f45;border-color:#fff}
+.hero .cta .btn.ghost{background:transparent;color:#fff;border-color:#f3c9d8}
+.rule{height:1px;background:linear-gradient(90deg,transparent,#e0b75a,transparent);margin:22px 0 0}
+@media(max-width:820px){.hero{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:1080px){.menu{display:inline-flex;align-items:center}.nav{gap:8px 10px}.nav .btn{margin-left:auto}.nav nav{display:none;order:9;width:100%;flex-direction:column;gap:0;margin:0;padding:4px 0 8px}.nav nav.open{display:flex}.nav nav a{padding:12px 4px;border-top:1px solid rgba(255,255,255,.12)}}
+@media(max-width:360px){.nav .btn{padding:0 14px}}
+</style>
+<div class="navwrap" id="top"><div class="nav">
+    <a class="logo" href="#top" aria-label="SahPlan, ke atas halaman"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><circle cx="11" cy="16" r="8" fill="none" stroke="#e0b75a" stroke-width="2.2"/><circle cx="19" cy="16" r="8" fill="none" stroke="#fff" stroke-width="2.2"/><path d="M19 4l2 3h-4z" fill="#e0b75a"/></svg>SahPlan</a>
+    <nav aria-label="Navigasi utama" id="mainNav">
+      <a href="#hitung">Hitung budget</a><a href="#fitur">Fitur</a><a href="#harga">Harga</a><a href="#vendor">Untuk vendor</a><a href="#pendiri">Pendiri</a><a href="#faq">FAQ</a><a href="#kontak">Kontak</a>
+    </nav>
+    <a class="btn" href="#daftar">Daftar</a>
+    <button class="menu" id="menuBtn" type="button" aria-expanded="false" aria-controls="mainNav">Menu</button>
+  </div></div>
+<header class="top">
+  <div class="band wrap hero" style="padding-bottom:0">
+    <h1>Nikah sesuai budget, tercatat sampai rupiah terakhir.</h1>
+    <div>
+      <p>Aplikasi perencana budget pernikahan untuk pasangan di seluruh Indonesia. Mulai dari pertanyaan “dananya berapa?”, SahPlan menyusun alokasi per pos, menampilkan gedung dan dekor yang terjangkau, mengingatkan cicilan vendor, lalu merekap amplop setelah hari H.</p>
+      <p class="cta"><a class="btn" href="#hitung">Hitung budget</a><a class="btn ghost" href="#daftar" data-role="Vendor">Daftar sebagai vendor</a></p>
+    </div>
+  </div>
+  <div class="wrap" style="padding-inline:max(5vw,16px)"><div class="rule"></div></div>
+</header>
+
+<style>
+#hitung{margin-top:-122px;padding-top:0}
+.calc{background:var(--card);border:1px solid var(--line);border-radius:22px;box-shadow:0 18px 40px -28px rgba(60,10,30,.45);display:grid;grid-template-columns:minmax(0,360px) minmax(0,1fr);overflow:hidden}
+.inp{padding:26px;border-right:1px solid var(--line);display:grid;gap:14px;align-content:start}
+.inp h2{font-size:26px}
+.f{display:grid;gap:5px}
+.f label{font-size:14px;font-weight:600}
+.f small{color:var(--muted);font-size:13px}
+input,select{font:16px/1.3 inherit;font-family:inherit;color:var(--ink);background:var(--bg);border:1.5px solid var(--line);border-radius:12px;padding:11px 12px;min-height:46px;width:100%}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.res{padding:26px;background:var(--blush);display:grid;gap:22px;align-content:start}
+.big{display:grid;grid-template-columns:repeat(auto-fit,minmax(11em,1fr));gap:14px}
+.k{font-size:14px;color:var(--muted)}
+.v{font:clamp(30px,3.6vw,44px)/1.05 "DM Serif Display",serif;white-space:nowrap}
+.v.gold{color:var(--gold)}
+.status{display:block;padding:12px 14px;border-radius:14px;background:var(--card);border:1px solid var(--line);font-weight:500}
+.status b{color:var(--ok)}.status.bad b{color:var(--warn)}
+.led{display:grid;gap:9px}
+.row{display:grid;grid-template-columns:minmax(0,10.5em) minmax(0,1fr) 4.2em 7.5em;gap:10px;align-items:center;font-size:15px}
+.row .bar{height:12px;border-radius:6px;background:color-mix(in srgb,var(--rose) 14%,transparent);overflow:hidden}
+.row .bar i{display:block;height:100%;background:var(--rose);border-radius:6px;transition:width .35s}
+.row.main .bar i{background:var(--gold)}
+.row input{min-height:36px;padding:6px 8px;text-align:right;font-size:15px}
+.row .amt{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.ledhead{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;align-items:baseline}
+.ledhead button{background:none;border:0;color:var(--rose);font:600 14px inherit;font-family:inherit;cursor:pointer;min-height:36px}
+.sum{font-size:14px;color:var(--muted)}.sum.bad{color:var(--warn);font-weight:600}
+.save{display:grid;gap:8px}
+.track{position:relative;height:18px;border-radius:9px;background:color-mix(in srgb,var(--ink) 10%,transparent);overflow:hidden}
+.track i{position:absolute;inset:0 auto 0 0;background:var(--ok);border-radius:9px;transition:width .35s}
+.track.bad i{background:var(--gold)}
+.note{font-size:13px;color:var(--muted)}
+@media(max-width:860px){.calc{grid-template-columns:minmax(0,1fr)}.inp{border-right:0;border-top:1px solid var(--line);order:2}.res{order:1}}
+@media(max-width:520px){.row{grid-template-columns:minmax(0,1fr) 4.2em 7em}.row .bar{grid-column:1/-1;order:3}}
+</style>
+<section class="band" id="hitung">
+  <div class="wrap calc">
+    <form class="inp" id="form" autocomplete="off" onsubmit="return false">
+      <h2>Hitung budget nikahmu</h2>
+      <div class="f"><label for="budget">Total dana nikah (Rp)</label><input id="budget" type="number" min="0" step="1000000" inputmode="numeric" value="120000000"><small id="budgetTxt"></small></div>
+      <div class="two">
+        <div class="f"><label for="guests">Jumlah tamu</label><input id="guests" type="number" min="20" step="10" inputmode="numeric" value="400"></div>
+        <div class="f"><label for="city">Kota</label><select id="city"></select></div>
+      </div>
+      <div class="two">
+        <div class="f"><label for="theme">Tema</label><select id="theme"></select></div>
+        <div class="f"><label for="date">Tanggal acara</label><input id="date" type="date"></div>
+      </div>
+      <div class="two">
+        <div class="f"><label for="saved">Tabungan saat ini</label><input id="saved" type="number" min="0" step="1000000" inputmode="numeric" value="45000000"></div>
+        <div class="f"><label for="monthly">Menabung per bulan</label><input id="monthly" type="number" min="0" step="500000" inputmode="numeric" value="6000000"></div>
+      </div>
+      <p class="note">Angka awal adalah contoh. Isianmu tersimpan di perangkat ini saja.</p>
+    </form>
+    <div class="res" aria-live="polite">
+      <div class="big">
+        <div><div class="k">Gedung &amp; katering per tamu</div><div class="v gold" id="perPax">–</div></div>
+        <div><div class="k">Dana tersedia di hari H</div><div class="v" id="avail">–</div></div>
+      </div>
+      <div class="status" id="status"></div>
+      <div class="led">
+        <div class="ledhead"><h3>Alokasi per pos</h3><span><span class="sum" id="pctSum"></span> <button type="button" id="resetAlloc">Kembalikan alokasi standar</button></span></div>
+        <div id="ledger"></div>
+      </div>
+      <div class="save">
+        <div class="ledhead"><h3>Simulasi budget aman</h3><span class="sum" id="months"></span></div>
+        <div class="track" id="track"><i id="fill"></i></div>
+        <div id="saveTxt"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.recs{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:28px}
+.cards{display:grid;gap:10px}
+.vc{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--card)}
+.vc .n{font-weight:600}
+.vc .p{color:var(--muted);font-size:14px}
+.tag{align-self:start;font-size:13px;font-weight:600;padding:4px 10px;border-radius:999px;white-space:nowrap}
+.tag.ok{background:color-mix(in srgb,var(--ok) 15%,transparent);color:var(--ok)}
+.tag.no{background:color-mix(in srgb,var(--warn) 12%,transparent);color:var(--warn)}
+.vc.off{opacity:.72}
+@media(max-width:860px){.recs{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" style="padding-top:0">
+  <div class="wrap">
+    <h2 style="margin-bottom:6px">Gedung dan dekor yang masuk budget</h2>
+    <p class="lead" style="margin:0 0 22px">Disaring dari alokasimu, jumlah tamu, kota, dan tema. Di aplikasi, setiap kartu berisi paket asli dari vendor terverifikasi di kotamu, lengkap dengan harga per tamu.</p>
+    <div class="recs">
+      <div><h3 style="margin-bottom:12px">Gedung &amp; katering</h3><div class="cards" id="venues"></div></div>
+      <div><h3 style="margin-bottom:12px">Dekorasi <span id="themeName" style="color:var(--muted);font-size:18px"></span></h3><div class="cards" id="decor"></div></div>
+    </div>
+    <p class="note" style="margin-top:14px">Kisaran di halaman ini adalah perkiraan harga pasaran untuk simulasi. Harga final mengikuti paket masing-masing vendor.</p>
+  </div>
+</section>
+
+<style>
+#fitur{background:var(--blush)}
+.feat{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:28px}
+.ft{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;display:grid;gap:10px;align-content:start}
+.ft svg{width:44px;height:44px}
+.ft p{margin:0;color:var(--muted)}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:40px;counter-reset:s}
+.st{border-top:2px solid var(--gold);padding-top:14px}
+.st b{display:block;font:20px "DM Serif Display",serif;margin-bottom:4px}
+.st p{margin:0;color:var(--muted);font-size:15px}
+@media(max-width:900px){.feat{grid-template-columns:repeat(2,minmax(0,1fr))}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.feat,.steps{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="fitur">
+  <div class="wrap">
+    <h2>Dana dulu, baru vendor</h2>
+    <p class="lead">Kebanyakan aplikasi pernikahan memamerkan vendor. SahPlan membalik urutannya, lalu mencatat setiap rupiah dari DP vendor sampai amplop tamu.</p>
+    <div class="feat" id="featGrid"></div>
+    <h3 style="margin-top:48px">Cara kerjanya</h3>
+    <div class="steps">
+      <div class="st"><b>Isi dana dan tamu</b><p>Target dana, tabungan, jumlah tamu, kota, dan tanggal.</p></div>
+      <div class="st"><b>Pilih yang terjangkau</b><p>Gedung dan dekor tersaring sesuai budget, harga paket terbuka.</p></div>
+      <div class="st"><b>Catat DP dan cicilan</b><p>Pengingat H-7 dan H-1, peringatan saat pos melewati alokasi.</p></div>
+      <div class="st"><b>Rekap setelah hari H</b><p>Buku tamu QR, amplop QRIS, laporan keuangan acara satu halaman.</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.amp{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
+.sheet{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;box-shadow:0 14px 30px -24px rgba(60,10,30,.5)}
+.sheet table{width:100%;border-collapse:collapse;font-size:15px}
+.sheet th{text-align:left;font-size:13px;color:var(--muted);font-weight:600;border-bottom:1px solid var(--line);padding:6px 4px}
+.sheet td{padding:8px 4px;border-bottom:1px solid var(--line)}
+.sheet td.r,.sheet th.r{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.sheet tfoot td{font-weight:700;border-bottom:0;color:var(--rose)}
+.ticks{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:10px}
+.ticks li{padding-left:28px;position:relative}
+.ticks li::before{content:"";position:absolute;left:0;top:.45em;width:14px;height:8px;border-left:2.5px solid var(--gold);border-bottom:2.5px solid var(--gold);transform:rotate(-45deg)}
+@media(max-width:860px){.amp{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band">
+  <div class="wrap amp">
+    <div>
+      <h2>Amplop dan kado, terekap otomatis</h2>
+      <p class="lead">Tamu memindai QR di meja penerima tamu, nama tercatat, amplop lewat QRIS langsung masuk ke rekening pengantin. Keluarga tinggal membaca laporannya.</p>
+      <ul class="ticks">
+        <li>Dana amplop diproses payment gateway berizin dan masuk langsung ke rekening pengantin. SahPlan tidak pernah memegang dana.</li>
+        <li>Amplop tunai dan kado tetap bisa dicatat manual di buku tamu yang sama.</li>
+        <li>Laporan pemasukan dan pengeluaran acara bisa dibagikan ke orang tua.</li>
+      </ul>
+    </div>
+    <div class="sheet">
+      <div class="ledhead" style="margin-bottom:8px"><h3>Laporan acara</h3><span class="note">Contoh tampilan</span></div>
+      <div class="scroll"><table>
+        <thead><tr><th>Tamu</th><th>Via</th><th class="r">Amplop</th></tr></thead>
+        <tbody id="ampRows"></tbody>
+        <tfoot><tr><td colspan="2">Total 4 tamu</td><td class="r" id="ampTot"></td></tr></tfoot>
+      </table></div>
+    </div>
+  </div>
+</section>
+
+<style>
+#harga{background:var(--field);color:#fff}
+#harga .lead{color:#f7d9e4}
+.plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:28px}
+.plan{background:var(--card);color:var(--ink);border-radius:20px;padding:24px;display:grid;gap:12px;align-content:start;border:1px solid var(--line)}
+.plan.hl{outline:3px solid #e0b75a}
+.price{font:40px/1 "DM Serif Display",serif;white-space:nowrap}
+.price small{font:500 14px "Plus Jakarta Sans",sans-serif;color:var(--muted)}
+.plan ul{margin:0;padding-left:18px;color:var(--muted)}
+.plan li{margin:4px 0}
+@media(max-width:860px){.plans{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="harga">
+  <div class="wrap">
+    <h2 style="color:#fff">Paket untuk pasangan</h2>
+    <p class="lead">Sekali bayar, tanpa langganan. Mulai gratis.</p>
+    <div class="plans">
+      <div class="plan"><h3>Gratis</h3><div class="price">Rp0</div><ul><li>Kalkulator budget dan alokasi per pos</li><li>Rekomendasi gedung dan dekor</li><li>Pencatatan pengeluaran dasar</li></ul><a class="btn ghost" href="#daftar" data-role="Calon pengantin">Mulai gratis</a></div>
+      <div class="plan hl"><h3>Premium</h3><div class="price">Rp149.000 <small>sekali bayar</small></div><ul><li>Semua fitur Gratis</li><li>Pengingat cicilan vendor</li><li>Buku tamu QR dan amplop digital</li><li>Laporan keuangan acara</li></ul><a class="btn" href="#daftar" data-role="Calon pengantin">Pilih Premium</a></div>
+      <div class="plan"><h3>Premium+</h3><div class="price">Rp399.000 <small>sekali bayar</small></div><ul><li>Semua fitur Premium</li><li>2 sesi konsultasi anggaran</li><li>Akses bersama untuk keluarga</li></ul><a class="btn ghost" href="#daftar" data-role="Calon pengantin">Pilih Premium+</a></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.vend{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:40px;align-items:start}
+.cmp{width:100%;border-collapse:collapse;font-size:15px;background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.cmp th,.cmp td{padding:12px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.cmp thead th{background:var(--blush);font-size:14px}
+.cmp td:first-child{color:var(--muted);font-size:14px;width:34%}
+@media(max-width:860px){.vend{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="vendor">
+  <div class="wrap vend">
+    <div>
+      <h2>Jadikan usaha Anda pilihan pasangan</h2>
+      <p class="lead">SahPlan adalah aplikasi, bukan wedding organizer. Kami tidak menjual paket pernikahan. Vendor mendaftar, paketnya tampil di aplikasi, dan pasangan yang budgetnya cocok menghubungi Anda langsung.</p>
+      <ul class="ticks">
+        <li>Terbuka untuk vendor di seluruh Indonesia: gedung, dekorasi, katering, rias &amp; busana, foto &amp; video, dan wedding organizer.</li>
+        <li>Calon klien datang dengan dana yang sudah sesuai paket Anda, jadi peluang deal lebih tinggi.</li>
+        <li>Lokasi, portofolio, dan harga paket diverifikasi tim kurasi. Vendor mendapat lencana “Harga Transparan” dan ulasan dari pasangan yang sudah menikah.</li>
+        <li>Kontrak dan pembayaran paket langsung antara Anda dan pasangan.</li>
+      </ul>
+      <p style="margin-top:22px"><a class="btn" href="#daftar" data-role="Vendor">Daftarkan usaha Anda</a></p>
+    </div>
+    <div class="scroll"><table class="cmp">
+      <thead><tr><th></th><th>Listing</th><th>Vendor Pro</th></tr></thead>
+      <tbody>
+        <tr><td>Biaya</td><td class="nw">Gratis</td><td><span class="nw">Rp499.000</span> per bulan</td></tr>
+        <tr><td>Komisi per booking</td><td>5%</td><td>3%</td></tr>
+        <tr><td>Tampil di rekomendasi</td><td>Ya</td><td>Posisi teratas</td></tr>
+        <tr><td>Statistik pengunjung</td><td>Tidak</td><td>Ya</td></tr>
+      </tbody>
+    </table></div>
+  </div>
+</section>
+
+<style>
+#tentang{background:var(--bg)}
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px}
+.vis{font:clamp(22px,2.4vw,28px)/1.3 "DM Serif Display",serif;color:var(--rose);margin:14px 0}
+.mis{margin:0;padding-left:20px}.mis li{margin:8px 0}
+.fact{border-left:3px solid var(--gold);padding-left:16px;margin-top:22px}
+.fact .v{font-size:clamp(30px,3.4vw,40px)}
+@media(max-width:860px){.about{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="tentang">
+  <div class="wrap about">
+    <div>
+      <h2>Tentang SahPlan</h2>
+      <p>“Sah” dari momen akad yang paling ditunggu, “Plan” berarti rencana.</p>
+      <p class="vis">Menjadi aplikasi perencanaan pernikahan berbasis anggaran nomor satu di Indonesia pada 2031, membantu 100.000 pasangan menikah sesuai budget tanpa terlilit utang.</p>
+      <div class="fact"><div class="v">1.480.048</div><div class="note">pernikahan di Indonesia pada 2025, sekitar 60,9% di Pulau Jawa. Sumber: BPS via <a href="https://goodstats.id/article/10-provinsi-dengan-angka-pernikahan-terendah-2025-AnOqD">GoodStats</a>.</div></div>
+    </div>
+    <div>
+      <h3>Misi kami</h3>
+      <ol class="mis">
+        <li><b>Anggaran yang jelas:</b> target dana, alokasi per pos, sampai jadwal cicilan vendor.</li>
+        <li><b>Vendor yang sesuai:</b> gedung dan dekor yang cocok dengan budget, tamu, lokasi, dan tema, dengan harga transparan.</li>
+        <li><b>Jaringan vendor tepercaya:</b> mitra yang dikurasi, berportofolio, dan membuka harga paket.</li>
+        <li><b>Keuangan rapi setelah acara:</b> buku tamu digital, amplop QRIS, dan rekap otomatis.</li>
+        <li><b>Literasi keuangan pasangan muda:</b> konten dan kelas menyusun dana nikah tanpa utang konsumtif.</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<style>
+#pendiri{background:var(--blush);position:relative;overflow:hidden}
+.fnd{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:clamp(28px,5vw,72px);align-items:center}
+.fnd .k2{color:var(--gold);font-weight:600;font-size:15px;margin:0 0 10px}
+.fnd h2{margin-bottom:16px}
+.fnd .lead{margin:0 0 14px}
+.orn{display:block;width:180px;height:18px;margin:22px 0}
+.pillars{display:grid;gap:12px;margin-top:6px}
+.pillars div{display:grid;grid-template-columns:28px minmax(0,1fr);gap:10px;align-items:start}
+.pillars svg{width:28px;height:28px}
+.pillars p{margin:0;font-size:15px}
+.people{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,3vw,36px);align-items:start}
+.person{margin:0;text-align:center}
+.person:nth-child(2){margin-top:48px}
+.arch{position:relative;padding:10px}
+.arch::before{content:"";position:absolute;inset:0;border:1.5px solid var(--gold);border-radius:999px 999px 22px 22px}
+.arch img{position:relative;display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:999px 999px 14px 14px;background:#fff;box-shadow:0 22px 40px -26px rgba(90,15,45,.55)}
+.person figcaption{padding-top:16px}
+.person b{display:block;font:24px/1.15 "DM Serif Display",Georgia,serif;text-wrap:balance}
+.role{display:inline-block;margin-top:8px;padding:4px 14px;border-radius:999px;background:var(--field);color:#fff;font-size:13px;font-weight:600}
+@media(max-width:860px){.fnd{grid-template-columns:minmax(0,1fr)}.fnd>.people{order:-1;max-width:560px}.person:nth-child(2){margin-top:28px}}
+@media(max-width:420px){.person b{font-size:19px}.arch{padding:6px}}
+</style>
+<section class="band" id="pendiri">
+  <div class="wrap fnd">
+    <div>
+      <p class="k2">Di balik SahPlan</p>
+      <h2>Pendiri SahPlan</h2>
+      <p class="lead">SahPlan didirikan oleh Riko dan Eriska Hadijah Hutagalung. Bagi banyak pasangan, biaya adalah bagian paling memusingkan saat menyiapkan pernikahan, sementara kebanyakan aplikasi pernikahan hanya memamerkan vendor.</p>
+      <p class="lead">Karena itu SahPlan dibangun dari sudut pandang pencatatan keuangan: dana dulu, baru vendor, dan setiap rupiah tercatat dari DP vendor sampai amplop tamu.</p>
+      <svg class="orn" viewBox="0 0 180 18" aria-hidden="true"><path d="M0 9h68M112 9h68" stroke="var(--gold)" stroke-width="1.2"/><circle cx="84" cy="9" r="7" fill="none" stroke="var(--gold)" stroke-width="1.6"/><circle cx="96" cy="9" r="7" fill="none" stroke="var(--rose)" stroke-width="1.6"/></svg>
+      <div class="pillars">
+        <div><svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="13" fill="var(--bg)"/><path d="M9 14l3.5 3.5L19 11" fill="none" stroke="var(--rose)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><p><b>Transparan:</b> harga paket vendor terbuka sejak awal.</p></div>
+        <div><svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="13" fill="var(--bg)"/><path d="M9 14l3.5 3.5L19 11" fill="none" stroke="var(--rose)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><p><b>Tercatat:</b> setiap DP, cicilan, dan amplop masuk laporan.</p></div>
+        <div><svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="13" fill="var(--bg)"/><path d="M9 14l3.5 3.5L19 11" fill="none" stroke="var(--rose)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><p><b>Tanpa utang:</b> pesta disesuaikan dengan dana, bukan sebaliknya.</p></div>
+      </div>
+    </div>
+    <div class="people">
+      <figure class="person"><div class="arch"><img src="images/riko.jpg" width="640" height="800" alt="Riko, Founder SahPlan" loading="lazy"></div><figcaption><b>Riko</b><span class="role">Founder</span></figcaption></figure>
+      <figure class="person"><div class="arch"><img src="images/eriska.jpg" width="640" height="800" alt="Eriska Hadijah Hutagalung, Founder SahPlan" loading="lazy"></div><figcaption><b>Eriska Hadijah Hutagalung</b><span class="role">Founder</span></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<style>
+.faq{max-width:860px}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{cursor:pointer;padding:16px 0;font-weight:600;font-size:17px;list-style:none;display:flex;justify-content:space-between;gap:16px}
+.faq summary::after{content:"+";color:var(--rose);font-size:22px;line-height:1}
+.faq details[open] summary::after{content:"–"}
+.faq p{margin:0 0 16px;color:var(--muted)}
+</style>
+<section class="band" id="faq">
+  <div class="wrap faq">
+    <h2 style="margin-bottom:12px">Pertanyaan umum</h2>
+    <details><summary>Apakah SahPlan menjual paket pernikahan?</summary><p>Tidak. SahPlan hanya menyediakan aplikasi. Paket gedung, dekor, dan layanan lain dijual langsung oleh vendor yang terdaftar, dan kontraknya dibuat antara pasangan dan vendor.</p></details>
+    <details><summary>Apakah SahPlan memegang uang amplop saya?</summary><p>Tidak. Pembayaran amplop digital diproses oleh payment gateway berizin dan langsung masuk ke rekening pengantin. SahPlan hanya mencatat nama tamu dan nominalnya.</p></details>
+    <details><summary>Di kota mana SahPlan bisa dipakai?</summary><p>Di seluruh Indonesia, lewat Android, iOS, dan web. Pilihan vendor mengikuti vendor yang sudah terdaftar di kotamu.</p></details>
+    <details><summary>Bagaimana vendor mendaftar di SahPlan?</summary><p>Isi formulir pendaftaran vendor di halaman ini. Tim kurasi mengecek lokasi, portofolio, dan harga paket, lalu usaha Anda tampil sebagai pilihan bagi pasangan yang budgetnya cocok. Listing gratis, dengan komisi 5% per booking.</p></details>
+    <details><summary>Apakah harga vendor di SahPlan sama dengan harga langsung?</summary><p>Vendor mitra wajib menampilkan harga paket secara terbuka. Pasangan yang booking lewat aplikasi mendapat cashback kecil.</p></details>
+    <details><summary>Bisakah orang tua ikut melihat anggaran?</summary><p>Bisa, lewat akses bersama di paket Premium+, atau dengan membagikan laporan biaya di paket Premium.</p></details>
+    <details><summary>Bagaimana vendor diverifikasi?</summary><p>Tim kurasi mengecek lokasi, portofolio, dan harga paket sebelum vendor tampil, lalu memantau ulasan dari pasangan yang sudah menikah.</p></details>
+  </div>
+</section>
+
+<style>
+#daftar{background:var(--field);color:#fff}
+.join{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:40px;align-items:start}
+.join .lead{color:#f7d9e4}
+.wl{background:var(--card);color:var(--ink);border-radius:20px;padding:24px;display:grid;gap:14px}
+.wl .btn{width:100%}
+.msg{padding:12px 14px;border-radius:12px;background:var(--blush);font-size:15px}
+.msg[hidden],.wl [hidden]{display:none!important}
+#daftar .cta .btn{background:#fff;color:#7a1f45;border-color:#fff}
+.admins{margin-top:26px;display:grid;gap:10px}
+.admins h3{color:#fff;margin-bottom:2px}
+.adm{display:flex;flex-wrap:wrap;align-items:center;gap:10px 12px;padding:12px 14px;border:1px solid rgba(243,201,216,.45);border-radius:16px;background:rgba(255,255,255,.06)}
+.adm>div{margin-right:auto}
+.al{display:block;font-size:13px;color:#f3c9d8}
+.adm b{font-size:19px;color:#fff;font-variant-numeric:tabular-nums}
+.btn.sm{min-height:40px;padding:0 16px;font-size:15px;background:#fff;color:#7a1f45;border-color:#fff}
+.btn.sm.ghost{background:transparent;color:#fff;border-color:#f3c9d8}
+#daftar .cta .btn.ghost{background:transparent;color:#fff;border-color:#f3c9d8}
+@media(max-width:860px){.join{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="daftar">
+  <div class="wrap join">
+    <div>
+      <h2 style="color:#fff">Daftar di SahPlan</h2>
+      <p class="lead">Untuk pasangan yang ingin merencanakan pernikahan sesuai budget, dan untuk vendor yang ingin menjadi pilihan mereka. Kirim formulir di samping, atau langsung hubungi admin kami lewat WhatsApp.</p>
+      <ul class="ticks" style="color:#f7d9e4">
+        <li>Pasangan: mulai gratis, upgrade kapan saja.</li>
+        <li>Vendor: listing gratis, tampil setelah lolos verifikasi.</li>
+      </ul>
+      <div class="admins" id="kontak">
+        <h3>Kontak admin</h3>
+        <div class="adm"><div><span class="al">Admin 1</span><b class="nw">0856-9184-8695</b></div><a class="btn sm" href="https://wa.me/6285691848695?text=Halo%20SahPlan%2C%20saya%20ingin%20bertanya.">WhatsApp</a><a class="btn sm ghost" href="tel:+6285691848695">Telepon</a></div>
+        <div class="adm"><div><span class="al">Admin 2</span><b class="nw">0822-6077-1498</b></div><a class="btn sm" href="https://wa.me/6282260771498?text=Halo%20SahPlan%2C%20saya%20ingin%20bertanya.">WhatsApp</a><a class="btn sm ghost" href="tel:+6282260771498">Telepon</a></div>
+      </div>
+      <p class="cta" id="appLinks" style="display:flex;flex-wrap:wrap;gap:10px;margin-top:18px"></p>
+    </div>
+    <form class="wl" id="wl" novalidate>
+      <div class="f"><label for="wRole">Saya mendaftar sebagai</label><select id="wRole"><option>Calon pengantin</option><option>Orang tua / keluarga</option><option>Vendor</option></select></div>
+      <div class="two">
+        <div class="f"><label for="wName">Nama</label><input id="wName" required autocomplete="name"></div>
+        <div class="f"><label for="wContact">Email atau nomor WhatsApp</label><input id="wContact" required autocomplete="email"></div>
+      </div>
+      <div class="two vonly" hidden>
+        <div class="f"><label for="wBiz">Nama usaha</label><input id="wBiz" autocomplete="organization"></div>
+        <div class="f"><label for="wCat">Kategori</label><select id="wCat"><option>Gedung / venue</option><option>Dekorasi</option><option>Katering</option><option>Rias &amp; busana</option><option>Foto &amp; video</option><option>Wedding organizer</option><option>Lainnya</option></select></div>
+      </div>
+      <div class="f vonly" hidden><label for="wLink">Instagram atau website portofolio</label><input id="wLink" inputmode="url"></div>
+      <div class="two">
+        <div class="f"><label for="wCity">Kota / kabupaten</label><input id="wCity" autocomplete="address-level2"></div>
+        <div class="f conly"><label for="wWhen">Rencana menikah</label><input id="wWhen" type="month"></div>
+      </div>
+      <button class="btn" type="submit">Daftar sekarang</button>
+      <div class="msg" id="wlMsg" hidden></div>
+      <p class="note" style="margin:0">Data hanya dipakai untuk menghubungimu soal layanan SahPlan. Baca <a href="kebijakan-privasi.html">kebijakan privasi</a>.</p>
+    </form>
+  </div>
+</section>
+
+<style>
+footer{border-top:1px solid var(--line)}
+.foot{display:grid;grid-template-columns:minmax(0,1.2fr) repeat(2,minmax(0,1fr));gap:28px;font-size:15px}
+.foot a{color:var(--ink)}
+.foot details summary{cursor:pointer;font-weight:600;min-height:32px}
+.foot details p{color:var(--muted);font-size:14px}
+@media(max-width:760px){.foot{grid-template-columns:minmax(0,1fr)}}
+</style>
+<footer class="band">
+  <div class="wrap foot">
+    <div>
+      <a class="logo" href="#" style="color:var(--rose)">SahPlan</a>
+      <p class="note">Aplikasi perencana dan pencatat keuangan pernikahan untuk pasangan dan vendor di seluruh Indonesia.</p>
+      <p class="note">Admin: <a href="https://wa.me/6285691848695">0856-9184-8695</a> · <a href="https://wa.me/6282260771498">0822-6077-1498</a> (WhatsApp)</p>
+      <p class="note" id="contactLine"></p>
+    </div>
+    <div>
+      <b>Menu</b>
+      <p style="margin:8px 0;display:grid;gap:6px"><a href="#hitung">Hitung budget</a><a href="#harga">Harga</a><a href="#vendor">Untuk vendor</a><a href="#tentang">Tentang</a><a href="#pendiri">Pendiri</a><a href="#kontak">Kontak admin</a><a href="kebijakan-privasi.html">Kebijakan privasi</a></p>
+    </div>
+    <div>
+      <details><summary>Syarat penggunaan</summary><p>SahPlan menyediakan aplikasi perencanaan dan pencatatan. Hasil kalkulator adalah simulasi, bukan penawaran harga. Paket, harga final, dan kontrak dibuat langsung antara pasangan dan vendor.</p></details>
+      <p class="note"><a href="kebijakan-privasi.html">Kebijakan privasi</a></p>
+      <p class="note">© <span id="yr"></span> SahPlan</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+{
+/* ===== Atur sebelum launching =====
+   formEndpoint: URL Formspree / Google Apps Script / backend Anda (POST JSON). Kosongkan jika belum ada.
+   whatsapp: nomor admin format 62xxxxxxxxxx, dipakai jika formEndpoint kosong.
+   email: alamat kontak yang tampil di footer.
+   playStore / appStore / webApp: tautan aplikasi; tombol hanya muncul jika diisi. */
+const CONFIG={formEndpoint:"",whatsapp:"6285691848695",email:"",playStore:"",appStore:"",webApp:""};
+
+const $=id=>document.getElementById(id);
+const nf=new Intl.NumberFormat('id-ID');
+const rp=n=>'Rp'+nf.format(Math.round(n));
+const jt=n=>!n?'Rp0':Math.abs(n)<1e6?rp(n):Math.abs(n)>=1e9?'Rp'+(n/1e9).toLocaleString('id-ID',{maximumFractionDigits:2})+' M':'Rp'+(n/1e6).toLocaleString('id-ID',{maximumFractionDigits:1})+' jt';
+const rb=n=>!n?'Rp0':Math.abs(n)>=1e6?jt(n):Math.abs(n)<1000?rp(n):'Rp'+nf.format(Math.round(n/1000))+' rb';
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+const CITIES=[['Banda Aceh',.8],['Medan',.9],['Padang',.8],['Pekanbaru',.9],['Batam',1],['Palembang',.85],['Bandar Lampung',.8],['Jakarta',1.1],['Bogor',.9],['Depok',.95],['Tangerang',1],['Tangerang Selatan',1.05],['Bekasi',.95],['Bandung',.95],['Semarang',.85],['Yogyakarta',.8],['Solo',.8],['Surabaya',.95],['Malang',.85],['Denpasar',1.05],['Mataram',.8],['Kupang',.8],['Pontianak',.85],['Banjarmasin',.85],['Balikpapan',.95],['Samarinda',.9],['Makassar',.85],['Manado',.85],['Palu',.8],['Kendari',.8],['Ambon',.85],['Jayapura',1.05],['Kota/kabupaten lain',.85]];
+const THEMES=['Modern minimalis','Adat Jawa','Adat Sunda','Adat Betawi','Islami','Garden / rustic'];
+const POS=[['Gedung & katering',45],['Dekorasi',12],['Busana & rias',10],['Foto & video',8],['Cincin & seserahan',7],['Hiburan & MC',5],['Undangan & suvenir',5],['Dana cadangan',8]];
+const VENUES=[['Aula / gedung serbaguna',90e3,150e3],['Restoran, ruang privat',150e3,250e3],['Gedung pernikahan menengah',200e3,350e3],['Ballroom hotel bintang 4',350e3,600e3]];
+const DECOR=[['Minimalis',8e6,15e6],['Standar pelaminan penuh',15e6,30e6],['Premium',30e6,60e6]];
+const AMP=[['Budi & keluarga','QRIS',500000],['Sinta','QRIS',300000],['Pak Rahmat','Tunai',1000000],['Tim kantor','QRIS',1500000]];
+
+$('city').innerHTML=CITIES.map((c,i)=>`<option value="${i}"${c[0]==='Jakarta'?' selected':''}>${c[0]}</option>`).join('');
+$('theme').innerHTML=THEMES.map((t,i)=>`<option value="${i}">${t}</option>`).join('');
+$('ledger').innerHTML=POS.map((p,i)=>`<div class="row${i?'':' main'}"><span>${p[0]}</span><span class="bar"><i id="b${i}"></i></span><input id="p${i}" type="number" min="0" max="100" step="1" aria-label="Persen ${p[0]}" value="${p[1]}"><span class="amt" id="a${i}"></span></div>`).join('');
+
+const d0=new Date();const dd=new Date(d0.getFullYear()+1,d0.getMonth(),14);
+$('date').value=`${dd.getFullYear()}-${String(dd.getMonth()+1).padStart(2,'0')}-${String(dd.getDate()).padStart(2,'0')}`;
+
+const KEY='sahplan-calc-v2';const ids=['budget','guests','city','theme','date','saved','monthly',...POS.map((_,i)=>'p'+i)];
+try{const s=JSON.parse(localStorage.getItem(KEY)||'null');if(s)ids.forEach(k=>{if(s[k]!=null&&$(k))$(k).value=s[k]})}catch(e){}
+
+const num=id=>Math.max(0,parseFloat($(id).value)||0);
+const featIcon=p=>`<svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="21" fill="var(--blush)"/><g fill="none" stroke="var(--rose)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">${p}</g></svg>`;
+const FEAT=[
+ ['Kalkulator budget','Target dana, alokasi per pos, dan sisa dana real-time.','<rect x="13" y="11" width="18" height="22" rx="3"/><path d="M17 17h10M17 23h3M24 23h3M17 28h3M24 28h3"/>'],
+ ['Rekomendasi sesuai dana','Gedung dan dekor tersaring otomatis menurut budget, tamu, lokasi, dan tema.','<path d="M12 31h20M15 31V19l7-6 7 6v12M20 31v-6h4v6"/>'],
+ ['Pengingat DP dan pelunasan','Kalender pembayaran vendor dengan notifikasi H-7 dan H-1.','<rect x="12" y="13" width="20" height="19" rx="3"/><path d="M12 19h20M17 10v5M27 10v5M18 25l3 3 5-5"/>'],
+ ['Peringatan over budget','Langsung tahu saat satu pos melewati alokasinya.','<path d="M22 12l11 19H11z"/><path d="M22 19v5M22 28h.01"/>'],
+ ['Vendor terverifikasi','Lokasi dan portofolio dicek, ulasan dari pasangan yang sudah menikah.','<path d="M22 11l9 4v6c0 6-4 10-9 12-5-2-9-6-9-12v-6z"/><path d="M18 22l3 3 5-5"/>'],
+ ['Buku tamu & amplop digital','QR di meja tamu, amplop via QRIS, rekap per nama tamu.','<rect x="11" y="15" width="22" height="15" rx="2"/><path d="M11 16l11 8 11-8"/>']];
+$('featGrid').innerHTML=FEAT.map(f=>`<div class="ft">${featIcon(f[2])}<h3>${f[0]}</h3><p>${f[1]}</p></div>`).join('');
+$('ampRows').innerHTML=AMP.map(a=>`<tr><td>${a[0]}</td><td>${a[1]}</td><td class="r">${rp(a[2])}</td></tr>`).join('');
+$('ampTot').textContent=rp(AMP.reduce((s,a)=>s+a[2],0));
+
+function calc(){
+  const B=num('budget'),G0=Math.floor(num('guests')),G=Math.max(1,G0),f=CITIES[+$('city').value][1],theme=THEMES[+$('theme').value];
+  const pct=POS.map((_,i)=>num('p'+i)),tot=pct.reduce((a,b)=>a+b,0);
+  const amt=pct.map(p=>B*p/100),maxp=Math.max(...pct,1);
+  pct.forEach((p,i)=>{$('b'+i).style.width=(p/maxp*100)+'%';$('a'+i).textContent=jt(amt[i])});
+  $('pctSum').textContent=`Total ${nf.format(tot)}%`;$('pctSum').className='sum'+(Math.abs(tot-100)>.01?' bad':'');
+  $('budgetTxt').textContent=rp(B);
+  const venueA=amt[0],pp=venueA/G;
+  $('perPax').textContent=rb(pp);
+
+  const now=new Date();const t=$('date').value?new Date($('date').value+'T00:00'):now;
+  const today=new Date(now.getFullYear(),now.getMonth(),now.getDate()),past=t<today;
+  const months=Math.max(0,(t.getFullYear()-now.getFullYear())*12+t.getMonth()-now.getMonth()-(t.getDate()<now.getDate()?1:0));
+  const saved=num('saved'),mon=num('monthly'),avail=saved+mon*months;
+  $('avail').textContent=jt(avail);
+  $('months').textContent=!$('date').value?'Tanggal belum diisi':past?'Tanggal sudah lewat':months?`${months} bulan lagi`:'Kurang dari sebulan lagi';
+  $('fill').style.width=Math.min(100,B?avail/B*100:100)+'%';
+  const ok=avail>=B;$('track').className='track'+(ok?'':' bad');
+  const need=months?(B-saved)/months:B-saved;
+  $('saveTxt').innerHTML=!B?'Isi total dana untuk melihat simulasi tabungan.':past?'Pilih tanggal acara yang akan datang untuk menghitung tabungan.':ok?`Target ${esc(jt(B))} tercapai sebelum hari H, lebih ${esc(jt(avail-B))}.`:`Kurang <b>${esc(jt(B-avail))}</b>. Agar aman tanpa utang, ${months?`menabung <b class="nw">${esc(rp(Math.max(0,need)))}</b> per bulan, `:''}kurangi tamu, kurangi pos yang bisa ditunda, atau geser tanggal.`;
+
+  const cheap=VENUES[0][1]*f;const st=$('status');
+  let msg,bad=false;
+  if(!B){msg='<b>Isi total dana nikah</b> untuk mulai menghitung.';bad=true}
+  else if(!G0){msg='<b>Isi jumlah tamu</b> untuk menghitung biaya per tamu.';bad=true}
+  else if(!$('date').value||past){msg='<b>Periksa tanggal acara.</b> Pilih tanggal yang akan datang.';bad=true}
+  else if(Math.abs(tot-100)>.01){msg=`<b>Alokasi belum 100%.</b> Totalnya ${esc(nf.format(tot))}%, sesuaikan persentase per pos.`;bad=true}
+  else if(pp<cheap){msg=`<b>Gedung &amp; katering terlalu tipis.</b> Dengan ${esc(nf.format(G))} tamu, dana ini cukup untuk sekitar ${esc(nf.format(Math.floor(venueA/cheap)))} tamu di gedung termurah.`;bad=true}
+  else if(!ok){msg=`<b>Budget belum aman.</b> Rencana pesta masuk akal, tetapi tabungan belum terkejar sebelum hari H.`;bad=true}
+  else msg=`<b>Budget aman.</b> ${esc(nf.format(G))} tamu di ${esc(CITIES[+$('city').value][0])} dengan dana ${esc(jt(B))} tercukupi dari tabungan.`;
+  st.innerHTML=msg;st.className='status'+(bad?' bad':'');
+
+  $('venues').innerHTML=VENUES.map(v=>{const lo=v[1]*f,hi=v[2]*f,fit=pp>=lo,maxG=Math.floor(venueA/lo);
+    return `<div class="vc${fit?'':' off'}"><span class="n">${v[0]}</span><span class="tag ${fit?'ok':'no'}">${fit?'Masuk budget':'Melebihi'}</span><span class="p">${rb(lo)}–${rb(hi)} per tamu · ${jt(lo*G)}–${jt(hi*G)}</span><span class="p nw">${fit?'':'maks '+nf.format(maxG)+' tamu'}</span></div>`}).join('');
+  $('themeName').textContent=theme.toLowerCase();
+  const decA=amt[1];
+  $('decor').innerHTML=DECOR.map(d=>{const lo=d[1]*f,hi=d[2]*f,fit=decA>=lo;
+    return `<div class="vc${fit?'':' off'}"><span class="n">${d[0]}</span><span class="tag ${fit?'ok':'no'}">${fit?'Masuk budget':'Melebihi'}</span><span class="p">${jt(lo)}–${jt(hi)}</span><span class="p nw">${fit?'':'kurang '+jt(lo-decA)}</span></div>`}).join('');
+
+  try{const s={};ids.forEach(k=>s[k]=$(k).value);localStorage.setItem(KEY,JSON.stringify(s))}catch(e){}
+}
+$('form').addEventListener('input',calc);
+$('ledger').addEventListener('input',calc);
+$('resetAlloc').addEventListener('click',()=>{POS.forEach((p,i)=>$('p'+i).value=p[1]);calc()});
+calc();
+{const nav=$('mainNav'),mb=$('menuBtn');
+ mb.addEventListener('click',()=>{const o=nav.classList.toggle('open');mb.setAttribute('aria-expanded',o);mb.textContent=o?'Tutup':'Menu'});
+ nav.addEventListener('click',e=>{if(e.target.closest('a')){nav.classList.remove('open');mb.setAttribute('aria-expanded','false');mb.textContent='Menu'}});}
+const goHash=()=>{const id=decodeURIComponent(location.hash.slice(1));const el=id&&document.getElementById(id);if(el)el.scrollIntoView({behavior:'instant',block:'start'})};
+if(location.hash){goHash();window.addEventListener('load',goHash);if(document.fonts)document.fonts.ready.then(goHash)}
+
+const roleUI=()=>{const v=$('wRole').value==='Vendor';document.querySelectorAll('.vonly').forEach(e=>e.hidden=!v);document.querySelectorAll('.conly').forEach(e=>e.hidden=v);$('wName').previousElementSibling.textContent=v?'Nama pemilik / PIC':'Nama'};
+$('wRole').addEventListener('change',roleUI);roleUI();
+document.querySelectorAll('[data-role]').forEach(a=>a.addEventListener('click',()=>{$('wRole').value=a.dataset.role;roleUI()}));
+$('appLinks').innerHTML=[[CONFIG.playStore,'Google Play'],[CONFIG.appStore,'App Store'],[CONFIG.webApp,'Buka versi web']].filter(x=>x[0]).map((x,i)=>`<a class="btn${i?' ghost':''}" href="${esc(x[0])}">${x[1]}</a>`).join('');
+$('yr').textContent=new Date().getFullYear();
+$('contactLine').innerHTML=[CONFIG.email&&`Email: <a href="mailto:${esc(CONFIG.email)}">${esc(CONFIG.email)}</a>`].filter(Boolean).join(' · ');
+
+$('wl').addEventListener('submit',async e=>{
+  e.preventDefault();const m=$('wlMsg');m.hidden=false;
+  const isV=$('wRole').value==='Vendor';
+  const data={peran:$('wRole').value,nama:$('wName').value.trim(),kontak:$('wContact').value.trim(),kota:$('wCity').value.trim(),usaha:isV?$('wBiz').value.trim():'',kategori:isV?$('wCat').value:'',portofolio:isV?$('wLink').value.trim():'',rencana:isV?'':$('wWhen').value,waktu:new Date().toLocaleString('id-ID')};
+  if(!data.nama||!data.kontak){m.textContent='Isi nama dan email atau nomor WhatsApp dulu, ya.';return}
+  if(isV&&!data.usaha){m.textContent='Isi nama usaha Anda dulu, ya.';return}
+  if(CONFIG.formEndpoint){
+    m.textContent='Mengirim…';
+    try{const r=await fetch(CONFIG.formEndpoint,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(data)});
+      if(!r.ok)throw 0;m.textContent=`Terima kasih, ${data.nama}! Pendaftaranmu sudah kami terima. Tim SahPlan akan segera menghubungimu.`;$('wl').reset()}
+    catch(err){m.textContent='Maaf, pendaftaran gagal terkirim. Coba lagi sebentar lagi.'}
+  }else if(CONFIG.whatsapp){
+    const txt=['Halo SahPlan, saya ingin mendaftar.',`Sebagai: ${data.peran}`,`Nama: ${data.nama}`,`Kontak: ${data.kontak}`,`Kota: ${data.kota}`,data.usaha&&`Usaha: ${data.usaha} (${data.kategori})`,data.portofolio&&`Portofolio: ${data.portofolio}`,data.rencana&&`Rencana menikah: ${data.rencana}`].filter(Boolean).join('\n');
+    m.innerHTML=`Satu langkah lagi: <a href="https://wa.me/${esc(CONFIG.whatsapp)}?text=${encodeURIComponent(txt)}">kirim pendaftaran lewat WhatsApp</a>.`;
+  }else{m.textContent='Formulir sedang tidak bisa menerima pendaftaran. Silakan hubungi kami lewat kontak di bagian bawah halaman.'}
+});
+}
+</script>
+</body>
+</html>
